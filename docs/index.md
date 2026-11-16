@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.11.03
+## Updated on 2026.11.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Recommender System
